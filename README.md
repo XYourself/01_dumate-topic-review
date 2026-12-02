@@ -1,4 +1,4 @@
-# 01_lab-bdwork
+# 01_dumate-topic-review
 
 百度搭子（DuMate）选题审核 Skill。
 
@@ -10,7 +10,7 @@
 
 ## 安装
 
-下载本仓库，将其中的 `dumate-topic-review/` 文件夹完整复制到 Codex 技能目录 `$CODEX_HOME/skills/`；未设置该环境变量时使用 `~/.codex/skills/`。文件夹内的 `SKILL.md` 和 `references/` 应一并保留。
+下载本仓库，将解压得到的仓库目录重命名为 `dumate-topic-review`，完整复制到 Codex 技能目录 `$CODEX_HOME/skills/`；未设置该环境变量时使用 `~/.codex/skills/`。根目录的 `SKILL.md` 和 `references/` 应一并保留。
 
 ## 使用
 
@@ -31,8 +31,8 @@ https://github.com/某用户/某项目
 
 ## 文件
 
-- [审核规则](dumate-topic-review/SKILL.md)
-- [案例库](dumate-topic-review/references/review-cases.md)
+- [审核规则](SKILL.md)
+- [案例库](references/review-cases.md)
 - [使用许可](LICENSE)
 
 ## 使用许可
