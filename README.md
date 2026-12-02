@@ -8,14 +8,31 @@
 
 支持范围：制作／开发游戏软件、任务代劳、AI赚钱、办公学习提效、AI工作台／AI陪伴／桌宠、企业行业与职能提效。桌宠类明确支持，不要求具备 AI 对话能力。
 
-## 安装
+## 安装到百度搭子 DuMate
 
-下载本仓库，将解压得到的仓库目录重命名为 `dumate-topic-review`，完整复制到 Codex 技能目录 `$CODEX_HOME/skills/`；未设置该环境变量时使用 `~/.codex/skills/`。根目录的 `SKILL.md` 和 `references/` 应一并保留。
+本 Skill 支持在百度搭子 DuMate 中安装使用。
+
+### 方式一：GitHub 链接导入
+
+1. 打开百度搭子 DuMate，进入「技能」（部分版本显示「专家套件·技能」）。
+2. 点击右上角「+ 添加」→「安装技能」，选择「URL 导入」。
+3. 填入本仓库地址：
+
+   https://github.com/XYourself/01_dumate-topic-review
+
+4. 点击「安装」，完成后到「我的技能」中确认该技能已启用。
+
+### 方式二：ZIP 文件上传
+
+下载本仓库，将 `SKILL.md` 和完整的 `references/` 目录一起打包为 ZIP，确保 `SKILL.md` 位于 ZIP 顶层。在 DuMate 的「安装技能」中选择「文件上传」，上传该 ZIP 并完成安装。请保留案例库，不要只上传单个 `SKILL.md`。
+
+菜单名称可能随版本变化。安装入口与文件要求见[百度搭子官方技能说明](https://aca.bce.baidu.com/doc/Dumate/s/9mrdg87nq)。
 
 ## 使用
 
+在「我的技能」中找到 `dumate-topic-review`，通过「去使用」新建任务并挂载技能，然后输入链接或选题：
+
 ```text
-$dumate-topic-review
 请判断以下项目：
 https://github.com/某用户/某项目
 选题角度：……
